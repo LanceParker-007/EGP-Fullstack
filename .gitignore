@@ -1,0 +1,5 @@
+client-new/.env
+server/.env
+server/.env.example
+server/node_modules
+client-new/node_modules
